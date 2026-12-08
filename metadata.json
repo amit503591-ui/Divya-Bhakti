@@ -1,0 +1,6 @@
+{
+  "name": "Divya Bhakti",
+  "description": "Indian & regional deities devotional companion with Hindi/English Chalisas, Aartis, Mantras with benefits, real-time synced audio, Hindu Panchang calendar, live temple darshan, and virtual puja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

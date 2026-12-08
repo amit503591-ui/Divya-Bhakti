@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Divya Bhakti</string>
+    <string name="app_subtitle">Sacred Chalisas, Aartis, Mantras &amp; Panchang</string>
+    <string name="nav_deities">Deities</string>
+    <string name="nav_deities_hi">देवी-देवता</string>
+    <string name="nav_darshan">Darshan</string>
+    <string name="nav_darshan_hi">दर्शन</string>
+    <string name="nav_panchang">Panchang</string>
+    <string name="nav_panchang_hi">पंचांग</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_settings_hi">सेटिंग्स</string>
+    <string name="cd_toggle_language">Switch language between Hindi and English</string>
+    <string name="cd_toggle_theme">Switch visual color theme</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause synchronized chanting</string>
+    <string name="cd_ring_bell">Ring sacred temple bell</string>
+    <string name="cd_offer_flowers">Offer sacred flowers</string>
+    <string name="cd_perform_aarti">Perform virtual Aarti</string>
+    <string name="cd_blow_shankh">Blow sacred Shankh</string>
+    <string name="cd_open_settings">Open customization settings</string>
+</resources>
