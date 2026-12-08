@@ -68,41 +68,7 @@ Divya Bhakti is built from the ground up to meet **Google Play Developer Program
 
 ---
 
-## Automated Signed Release (APK & AAB) via GitHub Releases
 
-The included GitHub Actions workflow (`.github/workflows/android-release.yml`) automatically runs Play Protect checks, unit tests, builds both signed **APK** and Google Play **AAB**, verifies signatures, and publishes them to **GitHub Releases**.
-
-### 1. Generate a Play Store Upload Keystore
-```bash
-keytool -genkeypair -v \
-  -keystore my-upload-key.jks \
-  -keyalg RSA -keysize 2048 -validity 10000 \
-  -alias upload
-```
-
-### 2. Encode the Keystore to Base64
-```bash
-base64 -w 0 my-upload-key.jks > keystore.b64
-```
-
-### 3. Add GitHub Repository Secrets
-In your GitHub repository, navigate to **Settings → Secrets and variables → Actions** and add:
-- `ANDROID_KEYSTORE_BASE64`: Contents of `keystore.b64`
-- `STORE_PASSWORD`: Your keystore password
-- `KEY_PASSWORD`: Your key password for alias `upload`
-
-### 4. Trigger a Signed Release
-Push a semantic version tag or run **Actions → Android Signed Release (APK & AAB) → Run workflow**:
-```bash
-git tag v1.0.0
-git push origin v1.0.0
-```
-GitHub Actions will publish:
-- `divya-bhakti-v1.0.0-release.aab` (upload directly to Google Play Console)
-- `divya-bhakti-v1.0.0-release.apk` (signed & verified APK for direct testing/distribution)
-- `SHA256SUMS.txt`
-
----
 
 ## Tech Stack
 - **Language & UI**: Kotlin, Jetpack Compose, Material Design 3 (`enableEdgeToEdge`)
